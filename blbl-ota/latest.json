@@ -1,8 +1,8 @@
 {
-  "version": "0.1.29-mod35.1",
-  "versionCode": 80,
-  "changelog": "1. 在线更新不再依赖 raw.githubusercontent.com：清单和 APK 会自动按 gh-proxy、ghproxy、jsDelivr、GitHub raw 多条镜像线路依次重试，仍然免 Token。\n2. 修复局域网安装页打开后空白、看不到上传地址的问题（此前漏了页面布局显示）。\n3. 局域网安装页会列出电视所有可用 IPv4 地址，打不开可点「换一个地址」逐个试；服务改为显式监听 IPv4 全部网卡。\n4. 安装包下载失败自动切换下一条线路，下载完仍会校验 SHA-256。",
-  "apkPath": "blbl-ota/BLBL-0.1.29-mod35.1.apk",
-  "sha256": "c46ece22f10f2f06f5798975d31d9f57db559085e503298e07fa288442862b02",
-  "size": 6057293
+  "version": "0.1.29-mod35.2",
+  "versionCode": 81,
+  "changelog": "1. 统一免 Token 体验：诊断中心新增「免 Token 上传」，一键把诊断包传到内置日志接收服务并显示/复制上传编号，不用再配置 GitHub/Gitee 仓库；私人仓库上传折叠为可选高级功能。\n2. AI 助手默认零配置：内置智谱 GLM-4.7-Flash 免费模型与 Key，GitHub/Gitee 公开查询免 Token 直接用，移除需要自备令牌的魔搭预设；换其他服务商或外部连接器时才需填 Key；旧版空 Key 会自动恢复内置配置。\n3. 抖音登录：隐藏原生验证码/密码入口，只保留扫码和网页版登录（推荐），扫码页和提示中增加网页版登录直达入口。\n4. 修复网页版抖音登录页左上角返回按钮显示不完整/被裁切的问题。",
+  "apkPath": "blbl-ota/BLBL-0.1.29-mod35.2.apk",
+  "sha256": "9cc4ce63b09b4f2a99d2bf2e3fcf20134d09d066bbb6cc59e3bfe1fa87089530",
+  "size": 6050970
 }
